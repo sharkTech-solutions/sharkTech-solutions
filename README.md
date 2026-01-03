@@ -1,16 +1,18 @@
-## Hi there 👋
+## 🦈 SharkTech
 
-<!--
-**sharkTech-solutions/sharkTech-solutions** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Somos uma agência focada em soluções digitais sob medida, ajudando empresas e profissionais a estruturarem, melhorarem e manterem sua presença digital com eficiência.
 
-Here are some ideas to get you started:
+🚀 Serviços:
+- Landing pages
+- Sistemas para o comércio (e-commerce)
+- Gerenciamento e manutenção de landing pages e sites existentes
+- Google Meu Negócio (criação, otimização e suporte)
+- Ativação de Windows
+- Pacote Office
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Trabalhamos com foco em soluções práticas, funcionais e alinhadas às necessidades reais de cada negócio.
+
+🌐 Site: https://www.sharktechdigital.com  
+💼 LinkedIn: https://www.linkedin.com/company/shark-tech-solutions  
+📩 Contato: contato@sharktechdigital.com
+
